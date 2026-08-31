@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects | Michael Joshua Nwatu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-inner">
+    <a href="index.html" class="logo"><span class="mark">MJ</span> Michael Joshua Nwatu</a>
+    <nav class="nav-links">
+      <a href="index.html" data-nav>Home</a>
+      <a href="about.html" data-nav>About</a>
+      <a href="education.html" data-nav>Education</a>
+      <a href="skills.html" data-nav>Skills</a>
+      <a href="projects.html" data-nav>Projects</a>
+      <a href="hobbies.html" data-nav>Hobbies</a>
+      <a href="cv.html" data-nav>CV</a>
+      <a href="contact.html" data-nav>Contact</a>
+    </nav>
+    <button class="burger" id="burgerBtn" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+<nav class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="education.html">Education</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="hobbies.html">Hobbies</a>
+    <a href="cv.html">CV</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+<main>
+  <section class="page-hero">
+    <span class="eyebrow">Projects</span>
+    <h1>Projects</h1>
+    <p>A selection of work across edge AI, healthcare, language technology, and applied machine learning.</p>
+  </section>
+
+  <section>
+    <div class="project-list">
+      <div class="project-card">
+        <h3>Mama Alert</h3>
+        <div class="subtitle">Edge-Intelligent Wearable for Preeclampsia Risk Classification</div>
+        <p>A low-resource wearable healthcare system designed to monitor pregnant women and classify preeclampsia risk using artificial intelligence at the edge. Runs offline health monitoring via onboard sensing and GSM communication.</p>
+        <div class="tech-row"><span>ESP32</span><span>MAX30102</span><span>TensorFlow Lite</span><span>TinyML</span><span>SIM800L GSM</span></div>
+      </div>
+      <div class="project-card">
+        <h3>AskDept AI Chatbot</h3>
+        <div class="subtitle">Retrieval-Augmented Departmental Assistant</div>
+        <p>An intelligent departmental assistant using Retrieval-Augmented Generation (RAG) to answer student questions directly from university documents.</p>
+        <div class="tech-row"><span>Python</span><span>LangChain</span><span>FAISS</span><span>HuggingFace</span><span>Streamlit</span></div>
+      </div>
+      <div class="project-card">
+        <h3>Hausa Text-to-Speech System</h3>
+        <div class="subtitle">Fine-Tuned Speech Synthesis for Low-Resource Languages</div>
+        <p>A speech synthesis system built by fine-tuning AI models for natural Hausa language generation, aimed at improving accessibility of AI tools for local languages.</p>
+        <div class="tech-row"><span>SpeechT5</span><span>Transformers</span><span>Python</span><span>Deep Learning</span></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="foot-name">Michael Joshua Nwatu</div>
+  <div class="foot-role">Computer Engineer &middot; AI &amp; Embedded Systems</div>
+  <div class="foot-contact">michael05josh@gmail.com</div>
+  <div class="foot-contact">+2348143234954</div>
+  <div class="foot-links">
+    <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+  </div>
+  <div class="copyright">© 2026 Michael Joshua Nwatu. All rights reserved.</div>
+</footer>
+
+<script src="assets/script.js"></script>
+</body>
+</html>
